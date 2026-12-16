@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Matheus Braga, Desenvolvedor Full Stack Sênior" />
+  <img src="./assets/terminal.svg" width="100%" alt="Matheus Braga, Desenvolvedor Full Stack Sênior" />
 </p>
 
 <p align="center">
