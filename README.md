@@ -1,33 +1,29 @@
-<h2 align="center">Hi 👋! My name is Matheus Braga (Gordeus) and I'm a Full Stack Developer</h2>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Matheus Braga, Desenvolvedor Full Stack Sênior" />
+</p>
 
-###
+<p align="center">
+  <a href="https://gordeusdev.vercel.app"><img src="https://img.shields.io/badge/portfólio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/matheusbragadev"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+  <a href="mailto:matheusbcp.dev@gmail.com"><img src="https://img.shields.io/badge/e--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=ff7b72" alt="E-mail" /></a>
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,js,ts,nodejs,mysql" height="40" alt="Front-end and Back-end skills" />
-</div>
+### O que eu construí
 
-###
+<a href="https://gordeusdev.vercel.app">
+  <img src="./assets/projetos.svg" width="100%" alt="Plataforma central de dados, Aure E-com, AureDash, Dashboards para clientes, Aure Social e Print Minas" />
+</a>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=supabase,express,androidstudio,postgres,azure,figma,git" height="40" alt="Tools and Cloud skills" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/insomnia/5E00D3" height="40" alt="insomnia logo" />
-</div>
+<sub>Os sistemas da Aure Digital são privados. Os estudos de caso completos estão no <a href="https://gordeusdev.vercel.app">portfólio</a>.</sub>
 
-###
+### Stack
 
-<div align="center">
-  <a href="https://mail.google.com/mail/?view=cm&to=matheusbcp.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="38" alt="gmail logo" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/matheus-braga-carraro-pedrosa-05b72b2a9/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="38" alt="linkedin logo" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,postgres,supabase,prisma,docker,githubactions,linux,nginx,tailwind&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, Supabase, Prisma, Docker, GitHub Actions, Linux, Nginx, Tailwind" />
+</p>
 
-###
+### Contribuições
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/gordeusbraga/gordeusbraga/output/snake.svg" alt="Snake animation" />
-</div>
-
-###
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gordeusbraga/gordeusbraga/output/snake.svg" alt="Cobrinha comendo as contribuições" />
+</p>
