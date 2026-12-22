@@ -4,7 +4,7 @@
 <rect x="0.5" y="0.5" width="4" height="149" rx="2" fill="#58a6ff"/>
 <text x="20" y="34" fill="#e6edf3" font-size="17" font-weight="700">Plataforma central de dados</text>
 <text x="420" y="33" fill="#58a6ff" font-size="12" text-anchor="end">Aure Digital</text>
-<text x="20" y="64" fill="#c9d1d9" font-size="14">8 bancos em 3 regiões unidos numa</text>
+<text x="20" y="64" fill="#c9d1d9" font-size="14">Vários bancos unidos numa</text>
 <text x="20" y="85" fill="#c9d1d9" font-size="14">base única, com login central.</text>
 <rect x="20" y="110" width="90" height="22" rx="11" fill="none" stroke="#30363d"/><text x="65" y="125" fill="#8b949e" font-size="12" text-anchor="middle">PostgreSQL</text><rect x="118" y="110" width="76" height="22" rx="11" fill="none" stroke="#30363d"/><text x="156" y="125" fill="#8b949e" font-size="12" text-anchor="middle">Supabase</text><rect x="202" y="110" width="68" height="22" rx="11" fill="none" stroke="#30363d"/><text x="236" y="125" fill="#8b949e" font-size="12" text-anchor="middle">Node.js</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.5s" fill="freeze"/>
 <rect x="462.5" y="0.5" width="437" height="149" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -18,7 +18,7 @@
 <rect x="0.5" y="174.5" width="4" height="149" rx="2" fill="#e3b341"/>
 <text x="20" y="208" fill="#e6edf3" font-size="17" font-weight="700">AureDash</text>
 <text x="420" y="207" fill="#e3b341" font-size="12" text-anchor="end">Aure Digital</text>
-<text x="20" y="238" fill="#c9d1d9" font-size="14">Monitora 364 projetos de mídia paga,</text>
+<text x="20" y="238" fill="#c9d1d9" font-size="14">Monitora projetos de mídia paga,</text>
 <text x="20" y="259" fill="#c9d1d9" font-size="14">com 100+ testes nas regras.</text>
 <rect x="20" y="284" width="68" height="22" rx="11" fill="none" stroke="#30363d"/><text x="54" y="299" fill="#8b949e" font-size="12" text-anchor="middle">Next.js</text><rect x="96" y="284" width="68" height="22" rx="11" fill="none" stroke="#30363d"/><text x="131" y="299" fill="#8b949e" font-size="12" text-anchor="middle">Express</text><rect x="173" y="284" width="61" height="22" rx="11" fill="none" stroke="#30363d"/><text x="203" y="299" fill="#8b949e" font-size="12" text-anchor="middle">Vitest</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.5s" fill="freeze"/>
 <rect x="462.5" y="174.5" width="437" height="149" rx="10" fill="#0d1117" stroke="#30363d"/>
